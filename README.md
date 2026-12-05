@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! <br>I'm a Senior Sofware Developer</h2>
+<h2 align="left">Hi 👋! <br>I'm a Senior Software Developer</h2>
 
 ###
 
